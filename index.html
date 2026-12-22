@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090817">
+  <meta name="description" content="HURGERNAI — votre assistant IA, simplement.">
+  <title>HURGERNAI — Chatbot IA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">H</span><span>HURGER<span class="accent">NAI</span></span></a>
+      <button class="new-chat" id="newChat">＋ Nouvelle conversation</button>
+      <p class="side-label">ESPACE</p>
+      <button class="side-link active">✦ <span>Assistant IA</span></button>
+      <button class="side-link" id="historyButton">◷ <span>Historique</span></button>
+      <div class="side-bottom"><div class="profile-avatar">H</div><div><strong>Mon espace</strong><small>Bienvenue sur HURGERNAI</small></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="menu-button" id="menuButton" aria-label="Ouvrir le menu">☰</button><div class="status"><span class="status-dot"></span> Assistant IA</div><span class="top-pill">BÊTA</span></header>
+      <section class="chat-area">
+        <div class="welcome" id="welcome">
+          <div class="hero-icon">✦</div>
+          <p class="eyebrow">VOTRE ESPACE INTELLIGENT</p>
+          <h1>Que voulez-vous<br><span>accomplir aujourd’hui ?</span></h1>
+          <p class="intro">Posez vos questions, explorez vos idées et avancez avec votre assistant IA.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Aide-moi à trouver une idée de projet."><b>✧</b><span><strong>Trouver une idée</strong><small>Développer un projet créatif</small></span><i>↗</i></button>
+            <button class="suggestion" data-prompt="Explique-moi simplement comment fonctionne l'intelligence artificielle."><b>⌘</b><span><strong>Apprendre quelque chose</strong><small>Comprendre un nouveau sujet</small></span><i>↗</i></button>
+            <button class="suggestion" data-prompt="Aide-moi à écrire un texte professionnel."><b>✎</b><span><strong>Écrire un texte</strong><small>Améliorer mes idées et mes mots</small></span><i>↗</i></button>
+            <button class="suggestion" data-prompt="Aide-moi à créer un site web."><b>⌘</b><span><strong>Créer un site web</strong><small>Commencer un projet numérique</small></span><i>↗</i></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <form class="composer" id="chatForm"><div class="input-wrap"><textarea id="prompt" rows="1" placeholder="Écrivez votre message ici…" aria-label="Votre message"></textarea><button class="send-button" type="submit" aria-label="Envoyer">➤</button></div><p>HURGERNAI peut faire des erreurs. Vérifiez les informations importantes.</p></form>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
